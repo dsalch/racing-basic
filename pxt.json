@@ -4,7 +4,8 @@
     "dependencies": {
         "core": "*",
         "radio": "*",
-        "microphone": "*"
+        "microphone": "*",
+        "yahboom_main": "github:dsalch/yahboom_main#v2.1.8"
     },
     "files": [
         "main.blocks",
